@@ -1,0 +1,8 @@
+{
+  "name": "gemini  of 灵韵 AI",
+  "description": "您的智能美妆与运势伴侣。利用先进的 AI 分析发质健康、皮肤状态，或结合中国传统面相学解读您的运势。",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
